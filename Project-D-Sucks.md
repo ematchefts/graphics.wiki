@@ -9,3 +9,5 @@ No invisible walls
 [No Unstuck Function] (https://github.com/ematchefts/graphics/wiki/Unstuck-Function)
 
 No sweet easter eggs
+
+No underwater physics
