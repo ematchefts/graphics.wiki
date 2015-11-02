@@ -4,6 +4,6 @@ Collision Detection
 
 NEEDS a story
 
-Invisible Walls
+No Invisible Walls
 
-Implement Reset Function
+[No Unstuck Function] (https://github.com/ematchefts/graphics/wiki/Unstuck-Function)
