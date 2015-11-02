@@ -1,6 +1,6 @@
 Welcome to the Graphics Project wiki!
 
-We're working on Cedarkart if you haven't figured that out yet.
+We're working on CedarKart if you haven't figured that out yet.
 
 A list of how project D currently sucks is located here:
 
