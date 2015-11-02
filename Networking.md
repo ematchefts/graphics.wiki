@@ -1,0 +1,1 @@
+We will implement networking under the model of one player being designated as the host, while other players connect to the host's machine.
