@@ -13,3 +13,7 @@ No sweet easter eggs
 No underwater physics
 
 Water tower looks dumb
+
+Models in general might need fixing
+
+There's no Hill
