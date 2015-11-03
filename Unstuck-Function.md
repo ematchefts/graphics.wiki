@@ -1,1 +1,1 @@
-(On this page, we will write our strategy for implementing a unstuck function, used to put players who have become stuck falling through the world or otherwise unable to move back into a driveable state.)
+The f1 unstuck function is a bit overkill. Perhaps a function that just pushes the kart out a bit?
